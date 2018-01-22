@@ -30,4 +30,4 @@ Mọc dưới tán rừng ẩm, nhiều mùn, thích hợp với nhiệt độ b
 
 Tháng 7 bắt đầu có quả chín và kéo dài đến tháng 9. Cuối tháng 10, phần thân khí sinh tàn lụi dần, lá rụng, để lại một vết sẹo ở đầu củ sâm và cây bắt đầu giai đoạn ngủ đông hết tháng 12. Chính căn cứ vào vết sẹo trên đầu củ mỗi mùa đông đến mà người ta có thể nhận biết cây sâm bao nhiêu tuổi, phải ít nhất 3 năm tuổi tức trên củ có một sẹo (sau 3 năm đầu sâm chỉ rụng một lá) mới có thể khai thác, khuyến cáo là trên 5 năm tuổi.Số tuổi càng cao giá trị của Sâm Ngọc Linh càng lớn. Mùa đông cũng là mùa thu hoạch tốt nhất phần thân rễ của sâm.
 <p style="text-align: center;"><iframe src="https://www.youtube.com/embed/JVkEYcyq-kU" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
-Nguồn: [http://samngoclinhquangnam.com/](http://samngoclinhquangnam.com/)
+Nguồn: <a href="http://samngoclinhquangnam.com/" target="_blank">http://samngoclinhquangnam.com/</a></span>
